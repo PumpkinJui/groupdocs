@@ -1,6 +1,6 @@
 ---
-description: 一起来雕刻图案吧！
 tags: [completed]
+authors: [量筒]
 ---
 
 # Minecraft Picross
@@ -13,7 +13,7 @@ tags: [completed]
 
 :::
 
-Minecraft Picross是一张以数织为基础玩法制作的地图，集合超过 100+ 个图案可供绘画。作者**狂野巴豆**。该地图已发布于多个平台。
+Minecraft Picross 是一张以数织为基础玩法制作的地图，集合超过 100+ 个图案可供绘画。作者**狂野巴豆**。该地图已发布于多个平台。
 
 ---
 
