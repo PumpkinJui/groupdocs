@@ -40,12 +40,10 @@ import Button from '/src/components/button/base';
 
 ## 资源包 & 行为包
 
-目前，服务器共安装了五个资源包 (Resource Pack)，并由 @YZBWDLT 整合为一个包。它们分别是：
+目前，服务器共安装了两个资源包 (Resource Pack)，并由 @YZBWDLT 整合为一个包。它们分别是：
 
-- [Bedrock Translation Patch](https://github.com/ff98sha/mclangcn) 26.0
-  - 用于修正基岩版的糟糕翻译。
-- [Force Mojangles](https://yzbwdlt.pages.dev/docs/dev_template/force_mojangles_v2) v2
-  - 用于呈现更好的 Molangles 英文和数字字体。
+- [Bedrock Translation Patch](https://github.com/ff98sha/mclangcn) 26.0，用于修正基岩版的糟糕翻译。
+- [Force Mojangles](https://yzbwdlt.pages.dev/docs/dev_template/force_mojangles_v2) v2，用于呈现更好的 Molangles 英文和数字字体。
 
 服务器的资源包为可选下载，你可以在全局资源中安装更多的包，以应用到生存服中。如欲自行安装我们所列出的包，请至「群文件：量筒测试群 - 生存服务器」下载。
 
