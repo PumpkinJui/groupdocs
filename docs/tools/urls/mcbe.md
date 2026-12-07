@@ -7,17 +7,21 @@ authors: [南瓜汁]
 
 ## 介绍
 
-Android, iOS, Windows 国际基岩版下载，可登入 Xbox。  
+Android, iOS, Windows 国际基岩版下载，可登入 Xbox。
+
 基本可以确认所有的网站都可靠，且其中的安装包安全。
+
+请注意，在 Android 上，一旦选定了一个版本库，就需要一直使用该版本库，因此需要慎重选择。这是由安装包签名机制决定的。如果要更换版本库，几乎只能卸载重装。我们推荐通过网站更新速度、维护时间等方面进行判断。
 
 ## 网址
 
 ### Android
 
-- [MineBBS/MCDL](https://mc.minebbs.com/#/)
 - [MC 版本库](https://bbk.endyun.ltd/download)
+- [MineBBS/MCDL](https://mc.minebbs.com/#/)
 - [MCAPKS/KLPBBS](https://mcapks.net/)
 - [星月 Minecraft 版本库](https://spectrollay.github.io/minecraft_repository/)
+- [小布の MC 版本库](https://mcdl.xbu.hk/)
 
 ### iOS
 
@@ -72,9 +76,3 @@ _**如需卸载，请在卸载前导出所有存档。**_
   成功安装的，签名一致。
 
 MT 管理器设置中有「APK 安装验证」选项，可以在安装前验证签名和版本号。该选项默认开启。
-
-### 关于 123 云盘
-
-对于 1 GB 以下的文件，123 云盘下载策略调整，有极大可能会在下载时弹出要求登录或者付费的弹窗。这时以前有账号的登录，以前没账号的用手机号现注册一个，**即可免费下载，不是非得掏钱**。更多详情请看 [KLPBBS 的公告](https://klpbbs.com/thread-123053-1-1.html)。
-
-同时，123 云盘仍然不限速。
