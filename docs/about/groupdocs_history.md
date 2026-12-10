@@ -10,15 +10,15 @@ sidebar_position: 2
 
 在短暂活跃后的相当长的一段时间里，群文档处于沉寂状态。
 
-## 兴起 (1.0, 群公告)
+## 兴起（1.0, 群公告）
 
-在 2021~2022 年的某个时间，群文档中的「常用网址汇总」(现名称为「网址大全」) 开始以群公告形式维护。
+在 2021~2022 年的某个时间，群文档中的「常用网址汇总」（现名称为「网址大全」）开始以群公告形式维护。
 
 在[生存 II 档](../servers/s3#历史)开服后，群文档中的「服务器设定」开始以群公告形式维护。
 
-## 迁移 (2.0, Notion)
+## 迁移（2.0, Notion）
 
-在这之后，因为群公告修改带来的干扰过大 (而可能只是升级了下服务器)，且具有字数限制 (服务器设定一度写了两条群公告)，开始寻求其他方案。所作尝试包括但不限于：
+在这之后，因为群公告修改带来的干扰过大（而可能只是升级了下服务器），且具有字数限制（服务器设定一度写了两条群公告），开始寻求其他方案。所作尝试包括但不限于：
 
 - 腾讯文档。内存占用过高，最后终于被它手机小程序弄得绷不住了。
 - Notion。在 2023 年 08 月 26 日正式取代了群公告。虽然网速过慢，有时打都打不开，但还是沿用了下去，只不过是做了些类似于镜像的功能。
@@ -27,7 +27,7 @@ sidebar_position: 2
 
 最终，群文档稳定在 Notion + Gitee Pages。出于某些原因，也留有 GitHub Pages。
 
-## 再迁移 (3.0, GitBook)
+## 再迁移（3.0, GitBook）
 
 2024 年 05 月，Gitee Pages 开始无法访问、部署和更新，疑似下线。
 
@@ -43,9 +43,9 @@ sidebar_position: 2
 08 月 15 日，群公告档案开始建设，并于 17 日完成。  
 12 月 12 日，群公告档案因体积过大被迁移到 anno 分支。
 
-## 架构迁移 (4.0, Docusaurus)
+## 架构迁移（4.0, Docusaurus）
 
-2024 年 09 月 16 日，使用 Docusaurus 的想法被提出 ([Issue #44](https://github.com/PumpkinJui/groupdocs/issues/44))，并在 10 月 07 日得到确认。但此后几个月，并没有向此方向推进。
+2024 年 09 月 16 日，使用 Docusaurus 的想法被提出（[Issue #44](https://github.com/PumpkinJui/groupdocs/issues/44)），并在 10 月 07 日得到确认。但此后几个月，并没有向此方向推进。
 
 2025 年 01 月 22 日，在将相关计划更新到群文档后，@量筒 提出进行迁移，并于 27 日完成。群公告档案在此期间被重新合并。
 
@@ -56,11 +56,13 @@ sidebar_position: 2
 10 日，群文档编辑队对是否更换 nekoawa 站点服务商进行投票。  
 13 日晚，nekoawa 站点改用 EdgeOne Pages 提供服务。
 
+2026 年 09 月 17 日至 28 日，群文档升级了使用的工具链，从 npm 和 markdownlint 改为 pnpm、Prettier 和 ESLint。同时，群文档换用本地搜索，不再使用 Algolia DocSearch。可以在[工具链更新](contributors/new_toolchain)了解更多信息。
+
 ## 现状
 
 目前，群文档信息如下：
 
-- 架构：Docusaurus
+- 架构：[Docusaurus](https://docusaurus.io/)
 - 源文件托管：[GitHub](https://github.com/PumpkinJui/groupdocs)
 - 部署：[EdgeOne Pages](https://docs.nekoawa.com/)
 - 部署：[Cloudflare Pages](https://groupdocs.pages.dev/)
