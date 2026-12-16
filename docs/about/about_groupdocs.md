@@ -10,21 +10,13 @@ sidebar_position: 1
 
 南瓜汁，仓库所有者，群管理员，群文档初始维护者。
 
-个人博客：
-
-[![Tencent Edgeone](/badges/edgeone.svg)](https://www.pumpkinjui.com/)
-
-[![Cloudflare Pages](/badges/cloudflare.svg)](https://pumpkinjui.pages.dev/)
+[个人博客](https://www.pumpkinjui.com/)
 
 ### [@YZBWDLT](https://github.com/YZBWDLT)
 
 量筒，仓库协作者，群主。
 
-个人博客 - 基岩版开发文档：
-
-[![Edgeone Pages](/badges/edgeone.svg)](https://mcdevdoc.nekoawa.com/)
-
-[![Cloudflare Pages](/badges/cloudflare.svg)](https://yzbwdlt.pages.dev/)
+个人博客 - [基岩版开发文档](https://mcdevdoc.nekoawa.com/)
 
 ### [@PigeonKI](https://github.com/PigeonKI)
 
@@ -36,9 +28,7 @@ sidebar_position: 1
 
 祉语，仓库协作者，群管理员。
 
-个人博客：
-
-[https://www.sakuranyako.com/](https://www.sakuranyako.com/)
+[个人博客](https://www.sakuranyako.com/)
 
 ### [@T3ND0UAR1S](https://github.com/T3ND0UAR1S)
 
@@ -50,21 +40,28 @@ sidebar_position: 1
 
 小飞侠，仓库协作者，群管理员。
 
-个人博客：
-
-[![Cloudflare Pages](/badges/cloudflare.svg)](https://wstd.pages.dev/)
+[个人博客](https://wstd.pages.dev/)
 
 ### [@foxKrisChambers](https://github.com/foxKrisChambers)
 
 文雨，仓库协作者，群管理员。
 
-## 托管 & 域名
+### [@GreeLeaf2580](https://github.com/GreeLeaf2580)
 
-这一切都是自动进行的！
+绿叶，仓库协作者，群管理员。
 
-- GitHub：@PumpkinJui
-- Cloudflare Pages：@PumpkinJui
-- EdgeOne Pages：@PumpkinJui
-- nekoawa：@祉语
+[个人博客](https://greeleaf.cn/)
 
-## [GitHub - Contributors 统计页面](https://github.com/PumpkinJui/groupdocs/graphs/contributors)
+## 域名及服务
+
+本站使用双域名、双服务托管，分别为[EdgeOne Makers](https://docs.nekoawa.com)和[Cloudflare Pages](https://groupdocs.pages.dev)。两个域名的内容完全相同。
+
+EdgeOne Makers在中国境内合规，对亚太地区的优化效果更好。推荐中国境内用户使用此域名进行访问。
+
+Cloudflare Pages适用于全球用户，是出于历史和冗余原因保留的。
+
+群文档于2019年成立，至今持续运行，并不断扩充内容。nekoawa站点自2024年06月17日运行至今。您可以在[群文档历史](groupdocs_history)页面查看群文档的历史。
+
+<!-- 群文档是依托「极筑 · 量筒地图测试群」建立的。QQ群号为：673941729。 -->
+
+nekoawa.com在中国境内拥有备案，备案号为：[苏ICP备2023040060号-2](https://beian.miit.gov.cn/)、[苏公网安备32060002000105号](https://beian.mps.gov.cn/#/query/webSearch?code=32060002000105)。

@@ -51,7 +51,7 @@ sidebar_position: 2
 
 28 日，群文档接入 Algolia DocSearch。
 
-07 月 31 日，群文档 EdgeOne Pages 实例创建并初次部署成功。  
+07 月 31 日，群文档 EdgeOne Pages（现 EdgeOne Makers）实例创建并初次部署成功。  
 08 月 08 日，EdgeOne Pages 试验站点成立。  
 10 日，群文档编辑队对是否更换 nekoawa 站点服务商进行投票。  
 13 日晚，nekoawa 站点改用 EdgeOne Pages 提供服务。
@@ -64,7 +64,7 @@ sidebar_position: 2
 
 - 架构：[Docusaurus](https://docusaurus.io/)
 - 源文件托管：[GitHub](https://github.com/PumpkinJui/groupdocs)
-- 部署：[EdgeOne Pages](https://docs.nekoawa.com/)
+- 部署：[EdgeOne Makers](https://docs.nekoawa.com/)
 - 部署：[Cloudflare Pages](https://groupdocs.pages.dev/)
 
 为保证图片加载速度，群文档所使用的图片大多经过压缩。源文件仍在 [GitHub](https://github.com/PumpkinJui/groupdocs-images) 上的独立仓库留有备份。
