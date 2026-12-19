@@ -17,7 +17,7 @@ Minecraft Picross 2 是 Minecraft Picross 系列的第二部作品，是一张�
 - **制作人表** 详情见[制作人表页面](credits)
 - **版本需求** 1.21.130+，或网易 3.10+。
 - **资源类型** 地图 - 小游戏地图
-- **最新版本** 2.0 - Snapshot 2
+- **最新版本** 2.0 - Snapshot 3
 - **更新日志** 详情见[更新日志页面](update_log/2_0)
 - **漏洞汇报** 详情见[GitHub](https://github.com/YZBWDLT/Minecraft-Picross-2/issues)
 
@@ -29,7 +29,7 @@ Minecraft Picross 2 是 Minecraft Picross 系列的第二部作品，是一张�
 
 ---
 
-## 最新版本更新日志：2.0 - Snapshot 2
+## 最新版本更新日志：2.0 - Snapshot 3
 
 :::info[测试目标]
 
