@@ -10,7 +10,35 @@ import DocCardList from '@theme/DocCardList';
 
 欢迎来到群资源板块。以下是所有群资源相关的子板块：
 
-**如果您需要按照创作进度排序，可以点击此跳转至[tags界面](./tags)**
+---
+
+## 最新动向
+
+<div className={styles.projectGrid}>
+  <Link to="/docs/resources/minecraft_picross/mp2/" className={styles.projectCard}>
+    ![数织系列封面](/resources/mp2/update_log/new_menu_2.png)
+    <h3>Minecraft Picross 2</h3>
+    <p>最新版本更新日志：2.0 - Snapshot 3</p>
+    <p>我们在这个版本中加入了 45 个新关卡，同时引入了不少的底层更新，其中就包括我们的新主菜单！我们这次还加入了**自动纠正**功能，如果你挖错了可以帮你纠正回来，but at what cost? 哼哼。自然是要付出代价的。</p>
+  </Link>
+  <!-- <Link to="/docs/resources/bedwars/" className={styles.projectCard}>
+    ![量筒的起床战争封面](./world_icon/news/bdws.webp)
+    <h3>量筒的起床战争</h3>
+    <p>起床战争是一款能够适用于任何地图的附加包，是基于 Hypixel 起床战争的特性而开发的资源。</p>
+    <p>解耦合</p>
+  </Link> -->
+  <Link to="https://greeleaf.cn/blog/liftchallenge" className={styles.projectCard}>
+    ![升空挑战封面](./world_icon/news/liftchallenge.webp)
+    <h3>升空挑战</h3>
+    <p>开发版-26y11m26d</p>
+    <p>由漂浮和缓降效果制成。该地图目前正处于制作阶段，待完成所有远处关卡时集中测试。</p>
+    <p>4-2设计完成。新增了“跳过本关”功能。修改了函数架构，减少了冗余重复函数文件。统一了命名空间</p>
+  </Link>
+</div>
+
+**如果您还需要按照创作进度排序，可以点击此跳转至[tags界面](/docs/tags)**
+
+---
 
 ## 量筒的作品
 
