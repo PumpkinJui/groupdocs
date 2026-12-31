@@ -197,15 +197,17 @@ Emmm…… huh?
 
 这时，应当考虑更换编辑器字体。字体可以根据自身喜好寻找和选择，此处为了节省寻找和评估的精力，作一些推荐。考虑中文支持、宽度 2:1 和美学因素，我个人推荐以下三种字体：[Maple Mono](https://font.subf.dev/zh-cn/)、[LXGW Bright Code](https://github.com/lxgw/LxgwBright-Code)、[Sarasa Mono](https://github.com/be5invis/Sarasa-Gothic)。
 
-以下对三种字体进行简要介绍。下载时，请善用[镜像](../../tools/howto/access_github#代理加速下载网站)。
+以下对三种字体进行简要介绍。下载时，请善用[镜像](../../tools/howto/access_github#代理加速下载网站)。截图仅作示例，并非最新版本。
 
 ![MapleMono-NF-CN-unhinted-V7.9](/about/contributors/new_toolchain/maple.webp)
 
-Maple Mono 是一款拥有独特字形、丰富连字和 [Nerd Fonts](https://www.nerdfonts.com/) 支持的字体。它原生提供[特性冻结](https://font.subf.dev/zh-cn/playground/)，意味着可以高度自定义，更轻松地满足多样化需求。中文部分基于 [Resource Han Rounded](https://github.com/CyanoHao/Resource-Han-Rounded)（资源黑体），风格圆润。
+Maple Mono 是一款拥有独特字形、丰富连字和 [Nerd Fonts](https://www.nerdfonts.com/) 支持的字体。它原生提供[特性冻结](https://font.subf.dev/zh-cn/playground/)，意味着可以高度自定义，更轻松地满足多样化需求。
 
-[下载](https://font.subf.dev/zh-cn/download/)选择 MapleMono-NF-CN-unhinted 即可。[自定义](https://font.subf.dev/zh-cn/playground/)时，在修改特性以后点击「自定义构建」，选择「自动下载」，格式和字符集选择「NF-CN」，Hinted 保持关闭，CORS 代理地址改为 `https://gh.sevencdn.com/https://github.com`，点击「构建并下载」即可。这一过程会首先下载字体包，然后在浏览器内逐个构建 16 种变体，耗时较长。
+[下载](https://font.subf.dev/zh-cn/download/)选择 MapleMono-NF-CN-unhinted 即可。注意该字体有些符号的字形较为特殊，如果不喜欢可以开启`cv01`特性，或者直接下载 Maple Mono Normal。
 
-也可以直接下载[本人自定义的版本](https://static.908878.xyz/MapleMono-NF-CN-unhinted-patch-V7.9-260917.zip)：Default 字宽，开启了 calt、cv02、cv05、cv35、cv42、cv43、cv97、ss03、ss07。托管于 Cloudflare R2。
+[自定义](https://font.subf.dev/zh-cn/playground/)时，首先根据个人喜好调整特性，在修改特性以后点击「构建」。格式选择「VF」，如果编辑器不支持则选择「TTF」。CJK选择「CN」，Nerd Fonts选择「NF」，行高和Hinted保持不变，点击「构建并下载」即可。
+
+本人自用的自定义配置，供参考：标准或紧凑字宽，开启了 calt、cv02、cv04、cv05、cv35、cv42、cv43、cv95、cv97、cv98、ss03、ss07、ss11。
 
 ![LxgwBrightCodeNF-v2.922](/about/contributors/new_toolchain/lxgw.webp)
 
